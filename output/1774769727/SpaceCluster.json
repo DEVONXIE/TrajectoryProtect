@@ -1,0 +1,1010 @@
+[
+    {
+        "trackId": 1,
+        "lat": 22.764403,
+        "lon": 108.31284,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.771125,
+            108.321999
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.76322,
+        "lon": 108.267223,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.767777999999996,
+            108.25383633333335
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.770899,
+        "lon": 108.357182,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.770899,
+            108.357182
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.767784,
+        "lon": 108.2402,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.767777999999996,
+            108.25383633333335
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.755623,
+        "lon": 108.404603,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.756766499999998,
+            108.3952195
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.77233,
+        "lon": 108.254086,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.767777999999996,
+            108.25383633333335
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.777847,
+        "lon": 108.331158,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.771125,
+            108.321999
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.75791,
+        "lon": 108.385836,
+        "time": "2026-02-28T16:00:00.000Z",
+        "relativeTime": 0.0,
+        "timeClusterLabel": 4,
+        "timeClusterCenter": 203.9235217391306,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.756766499999998,
+            108.3952195
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.775207,
+        "lon": 108.307699,
+        "time": "2026-02-28T16:08:13.031Z",
+        "relativeTime": 493.031,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.7753385,
+            108.312059
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.774638,
+        "lon": 108.26766,
+        "time": "2026-02-28T16:08:17.919Z",
+        "relativeTime": 497.919,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.77736333333333,
+            108.24873066666667
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.776961,
+        "lon": 108.353914,
+        "time": "2026-02-28T16:07:49.338Z",
+        "relativeTime": 469.338,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.7696095,
+            108.36549500000001
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.774317,
+        "lon": 108.22959,
+        "time": "2026-02-28T16:07:57.730Z",
+        "relativeTime": 477.73,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.77736333333333,
+            108.24873066666667
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.757834,
+        "lon": 108.407512,
+        "time": "2026-02-28T16:07:56.079Z",
+        "relativeTime": 476.079,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.757834,
+            108.407512
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.783135,
+        "lon": 108.248942,
+        "time": "2026-02-28T16:07:41.642Z",
+        "relativeTime": 461.642,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.77736333333333,
+            108.24873066666667
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.77547,
+        "lon": 108.316419,
+        "time": "2026-02-28T16:08:34.800Z",
+        "relativeTime": 514.8,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.7753385,
+            108.312059
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.762258,
+        "lon": 108.377076,
+        "time": "2026-02-28T16:08:01.264Z",
+        "relativeTime": 481.264,
+        "timeClusterLabel": 9,
+        "timeClusterCenter": 708.7682355769234,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.7696095,
+            108.36549500000001
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.790078,
+        "lon": 108.307578,
+        "time": "2026-02-28T16:18:21.978Z",
+        "relativeTime": 1101.978,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.78783,
+            108.31442100000001
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.792243,
+        "lon": 108.268255,
+        "time": "2026-02-28T16:19:34.276Z",
+        "relativeTime": 1174.276,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.790584,
+            108.246399
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.788909,
+        "lon": 108.349739,
+        "time": "2026-02-28T16:18:07.827Z",
+        "relativeTime": 1087.827,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.780177000000002,
+            108.3592645
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.785522,
+        "lon": 108.218504,
+        "time": "2026-02-28T16:18:07.742Z",
+        "relativeTime": 1087.742,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.790584,
+            108.246399
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.765849,
+        "lon": 108.41099,
+        "time": "2026-02-28T16:17:52.738Z",
+        "relativeTime": 1072.738,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.765849,
+            108.41099
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.793987,
+        "lon": 108.252438,
+        "time": "2026-02-28T16:18:24.775Z",
+        "relativeTime": 1104.775,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.790584,
+            108.246399
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.785582,
+        "lon": 108.321264,
+        "time": "2026-02-28T16:18:54.337Z",
+        "relativeTime": 1134.337,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.78783,
+            108.31442100000001
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.771445,
+        "lon": 108.36879,
+        "time": "2026-02-28T16:17:51.582Z",
+        "relativeTime": 1071.582,
+        "timeClusterLabel": 1,
+        "timeClusterCenter": 1428.9563928571429,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.780177000000002,
+            108.3592645
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.808754,
+        "lon": 108.311127,
+        "time": "2026-02-28T16:31:21.308Z",
+        "relativeTime": 1881.308,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.8062295,
+            108.31346049999999
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.809202,
+        "lon": 108.272222,
+        "time": "2026-02-28T16:31:12.778Z",
+        "relativeTime": 1872.778,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.807865666666668,
+            108.24721699999999
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.802093,
+        "lon": 108.363425,
+        "time": "2026-02-28T16:31:09.826Z",
+        "relativeTime": 1869.826,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.791213499999998,
+            108.3571505
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.80566,
+        "lon": 108.21698,
+        "time": "2026-02-28T16:31:45.715Z",
+        "relativeTime": 1905.715,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.807865666666668,
+            108.24721699999999
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.782085,
+        "lon": 108.422642,
+        "time": "2026-02-28T16:31:03.473Z",
+        "relativeTime": 1863.473,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.782085,
+            108.422642
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.808735,
+        "lon": 108.252449,
+        "time": "2026-02-28T16:31:35.074Z",
+        "relativeTime": 1895.074,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.807865666666668,
+            108.24721699999999
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.803705,
+        "lon": 108.315794,
+        "time": "2026-02-28T16:31:45.574Z",
+        "relativeTime": 1905.574,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.8062295,
+            108.31346049999999
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.780334,
+        "lon": 108.350876,
+        "time": "2026-02-28T16:32:37.846Z",
+        "relativeTime": 1957.846,
+        "timeClusterLabel": 3,
+        "timeClusterCenter": 2287.9471261682243,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.791213499999998,
+            108.3571505
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.825718,
+        "lon": 108.319956,
+        "time": "2026-02-28T16:45:32.961Z",
+        "relativeTime": 2732.961,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.823656,
+            108.30682466666667
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.825298,
+        "lon": 108.283638,
+        "time": "2026-02-28T16:44:45.624Z",
+        "relativeTime": 2685.624,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.823656,
+            108.30682466666667
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.817813,
+        "lon": 108.375154,
+        "time": "2026-02-28T16:44:32.558Z",
+        "relativeTime": 2672.558,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.807071999999998,
+            108.3632095
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.824816,
+        "lon": 108.212505,
+        "time": "2026-02-28T16:45:04.709Z",
+        "relativeTime": 2704.709,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.824404,
+            108.23086599999999
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.798498,
+        "lon": 108.416315,
+        "time": "2026-02-28T16:44:35.510Z",
+        "relativeTime": 2675.51,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.798498,
+            108.416315
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.823992,
+        "lon": 108.249227,
+        "time": "2026-02-28T16:44:34.841Z",
+        "relativeTime": 2674.841,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.824404,
+            108.23086599999999
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.819952,
+        "lon": 108.31688,
+        "time": "2026-02-28T16:44:48.722Z",
+        "relativeTime": 2688.722,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.823656,
+            108.30682466666667
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.796331,
+        "lon": 108.351265,
+        "time": "2026-02-28T16:44:53.046Z",
+        "relativeTime": 2693.046,
+        "timeClusterLabel": 6,
+        "timeClusterCenter": 3042.8308385650225,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.807071999999998,
+            108.3632095
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.842925,
+        "lon": 108.319868,
+        "time": "2026-02-28T16:58:03.767Z",
+        "relativeTime": 3483.767,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.839941000000003,
+            108.321406
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.836648,
+        "lon": 108.280268,
+        "time": "2026-02-28T16:56:53.168Z",
+        "relativeTime": 3413.168,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.8392005,
+            108.2648405
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.834847,
+        "lon": 108.37412,
+        "time": "2026-02-28T16:56:33.988Z",
+        "relativeTime": 3393.988,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.81909166666667,
+            108.385296
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.842985,
+        "lon": 108.210392,
+        "time": "2026-02-28T16:57:13.464Z",
+        "relativeTime": 3433.464,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.842985,
+            108.210392
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.816227,
+        "lon": 108.413659,
+        "time": "2026-02-28T16:57:55.026Z",
+        "relativeTime": 3475.026,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.81909166666667,
+            108.385296
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.841753,
+        "lon": 108.249413,
+        "time": "2026-02-28T16:56:40.319Z",
+        "relativeTime": 3400.319,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.8392005,
+            108.2648405
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.836957,
+        "lon": 108.322944,
+        "time": "2026-02-28T16:57:55.294Z",
+        "relativeTime": 3475.294,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.839941000000003,
+            108.321406
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.806201,
+        "lon": 108.368109,
+        "time": "2026-02-28T16:57:14.929Z",
+        "relativeTime": 3434.929,
+        "timeClusterLabel": 0,
+        "timeClusterCenter": 3726.5230518134713,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.81909166666667,
+            108.385296
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.858664,
+        "lon": 108.316284,
+        "time": "2026-02-28T17:08:44.352Z",
+        "relativeTime": 4124.352,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.8535775,
+            108.32074499999999
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.854057,
+        "lon": 108.279156,
+        "time": "2026-02-28T17:09:02.605Z",
+        "relativeTime": 4142.605,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.854057,
+            108.279156
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.851574,
+        "lon": 108.368057,
+        "time": "2026-02-28T17:07:26.268Z",
+        "relativeTime": 4046.268,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.830961333333335,
+            108.38476466666667
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.856211,
+        "lon": 108.216541,
+        "time": "2026-02-28T17:07:31.523Z",
+        "relativeTime": 4051.523,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.8548185,
+            108.2298155
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.825871,
+        "lon": 108.403399,
+        "time": "2026-02-28T17:08:31.917Z",
+        "relativeTime": 4111.917,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.830961333333335,
+            108.38476466666667
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.853426,
+        "lon": 108.24309,
+        "time": "2026-02-28T17:08:01.934Z",
+        "relativeTime": 4081.934,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.8548185,
+            108.2298155
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.848491,
+        "lon": 108.325206,
+        "time": "2026-02-28T17:07:42.140Z",
+        "relativeTime": 4062.14,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.8535775,
+            108.32074499999999
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.815439,
+        "lon": 108.382838,
+        "time": "2026-02-28T17:09:29.623Z",
+        "relativeTime": 4169.623,
+        "timeClusterLabel": 8,
+        "timeClusterCenter": 4365.132807339449,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.830961333333335,
+            108.38476466666667
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.871947,
+        "lon": 108.314694,
+        "time": "2026-02-28T17:17:35.993Z",
+        "relativeTime": 4655.993,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.8656025,
+            108.324961
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.86296,
+        "lon": 108.271388,
+        "time": "2026-02-28T17:19:09.835Z",
+        "relativeTime": 4749.835,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.862857333333334,
+            108.25072266666666
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.863733,
+        "lon": 108.361155,
+        "time": "2026-02-28T17:17:34.501Z",
+        "relativeTime": 4654.501,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.863733,
+            108.361155
+        ]
+    },
+    {
+        "trackId": 4,
+        "lat": 22.860915,
+        "lon": 108.232442,
+        "time": "2026-02-28T17:17:52.061Z",
+        "relativeTime": 4672.061,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.862857333333334,
+            108.25072266666666
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.840032,
+        "lon": 108.401966,
+        "time": "2026-02-28T17:18:03.939Z",
+        "relativeTime": 4683.939,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.8292845,
+            108.3979855
+        ]
+    },
+    {
+        "trackId": 6,
+        "lat": 22.864697,
+        "lon": 108.248338,
+        "time": "2026-02-28T17:17:56.732Z",
+        "relativeTime": 4676.732,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.862857333333334,
+            108.25072266666666
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.859258,
+        "lon": 108.335228,
+        "time": "2026-02-28T17:18:35.936Z",
+        "relativeTime": 4715.936,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.8656025,
+            108.324961
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.818537,
+        "lon": 108.394005,
+        "time": "2026-02-28T17:17:43.933Z",
+        "relativeTime": 4663.933,
+        "timeClusterLabel": 2,
+        "timeClusterCenter": 4916.294861538461,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.8292845,
+            108.3979855
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.887129,
+        "lon": 108.311777,
+        "time": "2026-02-28T17:28:52.913Z",
+        "relativeTime": 5332.913,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.8793125,
+            108.32136550000001
+        ]
+    },
+    {
+        "trackId": 2,
+        "lat": 22.877461,
+        "lon": 108.271115,
+        "time": "2026-02-28T17:29:06.724Z",
+        "relativeTime": 5346.724,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.877461,
+            108.271115
+        ]
+    },
+    {
+        "trackId": 3,
+        "lat": 22.875037,
+        "lon": 108.360394,
+        "time": "2026-02-28T17:28:14.665Z",
+        "relativeTime": 5294.665,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.875037,
+            108.360394
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.85777,
+        "lon": 108.40212,
+        "time": "2026-02-28T17:29:53.441Z",
+        "relativeTime": 5393.441,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.842981,
+            108.402295
+        ]
+    },
+    {
+        "trackId": 7,
+        "lat": 22.871496,
+        "lon": 108.330954,
+        "time": "2026-02-28T17:27:57.195Z",
+        "relativeTime": 5277.195,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 2,
+        "spaceClusterCenter": [
+            22.8793125,
+            108.32136550000001
+        ]
+    },
+    {
+        "trackId": 8,
+        "lat": 22.828192,
+        "lon": 108.40247,
+        "time": "2026-02-28T17:28:06.748Z",
+        "relativeTime": 5286.748,
+        "timeClusterLabel": 7,
+        "timeClusterCenter": 5625.758356521739,
+        "spaceClusterLabel": 3,
+        "spaceClusterCenter": [
+            22.842981,
+            108.402295
+        ]
+    },
+    {
+        "trackId": 1,
+        "lat": 22.904473,
+        "lon": 108.307883,
+        "time": "2026-02-28T17:43:11.956Z",
+        "relativeTime": 6191.956,
+        "timeClusterLabel": 5,
+        "timeClusterCenter": 6739.640320754716,
+        "spaceClusterLabel": 0,
+        "spaceClusterCenter": [
+            22.904473,
+            108.307883
+        ]
+    },
+    {
+        "trackId": 5,
+        "lat": 22.879407,
+        "lon": 108.390366,
+        "time": "2026-02-28T17:46:19.056Z",
+        "relativeTime": 6379.056,
+        "timeClusterLabel": 5,
+        "timeClusterCenter": 6739.640320754716,
+        "spaceClusterLabel": 1,
+        "spaceClusterCenter": [
+            22.879407,
+            108.390366
+        ]
+    }
+]
